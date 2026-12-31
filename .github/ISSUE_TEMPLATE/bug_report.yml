@@ -1,0 +1,49 @@
+name: Report a bug
+description: Something in the pack is broken or looks wrong
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: input
+    id: version
+    attributes:
+      label: Pack version
+      description: It's shown next to the pack in your mod manager.
+      placeholder: "Example: 1.6.5"
+    validations:
+      required: true
+  - type: input
+    id: suit
+    attributes:
+      label: Which suit?
+      placeholder: "Example: Master Chief, or all of them"
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: Say what you were doing, and how you died if it's about a body or a death sound. Screenshots and videos help, just drag them in.
+    validations:
+      required: true
+  - type: dropdown
+    id: players
+    attributes:
+      label: Were you playing with other people?
+      options:
+        - Alone
+        - With others, and I was the host
+        - With others, and someone else was the host
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: Log file
+      description: |
+        Drag `LogOutput.log` into this box. In your mod manager, go to Settings, then Browse profile folder, then open the BepInEx folder.
+        Close the game first, and don't start it again before you grab the file. The log can show your Windows user name.
+  - type: textarea
+    id: mods
+    attributes:
+      label: Other mods
+      description: Any other mods that change suits, player models or bodies.
