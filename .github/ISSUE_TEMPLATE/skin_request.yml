@@ -1,0 +1,36 @@
+name: Request a skin
+description: Ask for a character or suit to be added to the pack
+title: "[Skin] "
+labels: ["enhancement"]
+body:
+  - type: input
+    id: character
+    attributes:
+      label: Who or what is it?
+      description: The character's name and what they're from.
+      placeholder: "Example: Isaac Clarke from Dead Space"
+    validations:
+      required: true
+  - type: textarea
+    id: model
+    attributes:
+      label: Link to a 3D model
+      description: Sketchfab, a Garry's Mod addon, another Lethal Company mod, anything like that. It has to be a model the author lets people reuse. Leave it empty if you don't have one.
+  - type: textarea
+    id: pictures
+    attributes:
+      label: Pictures
+      description: Drag pictures into this box if there's a certain version or outfit you want.
+  - type: textarea
+    id: sound
+    attributes:
+      label: Death sound idea
+      description: A link and the time in the video is perfect. This one is optional.
+      placeholder: "Example: the scream at 1:24 in this video"
+  - type: checkboxes
+    id: checked
+    attributes:
+      label: Before you send it
+      options:
+        - label: I checked that nobody has asked for this skin already.
+          required: true
